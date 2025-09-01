@@ -1,0 +1,187 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #0066cc;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 42px;
+  margin-right: 10px;
+}
+
+.logo span {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin: 0 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 6px 0;
+  position: relative;
+  transition: color 0.3s;
+}
+
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: white;
+  transition: width 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffdf70;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+
+.landing {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1580281658629-14a0d6b1a912?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 80px;
+}
+
+.overlay {
+  text-align: center;
+  color: white;
+  background: linear-gradient(to bottom right, rgba(0,102,204,0.8), rgba(0,0,0,0.5));
+  padding: 50px;
+  border-radius: 20px;
+  max-width: 650px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.overlay h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.overlay p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+
+.login-box {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  margin: 0 auto;
+  color: #333;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+  transition: transform 0.3s;
+}
+
+.login-box:hover {
+  transform: translateY(-5px);
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0066cc;
+}
+
+.login-box label {
+  font-weight: bold;
+  display: block;
+  margin: 10px 0 5px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.login-box input:focus {
+  border-color: #0066cc;
+  box-shadow: 0 0 10px rgba(0,102,204,0.6);
+}
+
+.login-box button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(45deg, #0066cc, #0099ff);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.login-box button:hover {
+  background: linear-gradient(45deg, #004d99, #007acc);
+  box-shadow: 0 0 12px rgba(0,102,204,0.7);
+}
+
+
+.signup-text {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.signup-text a {
+  color: #0066cc;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.signup-text a:hover {
+  color: #004d99;
+  text-decoration: underline;
+}
